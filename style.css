@@ -359,6 +359,11 @@ button {
         font-size: 2rem;
     }
 
+    .presentation__coffe-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
 
 
 }
