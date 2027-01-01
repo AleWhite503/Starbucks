@@ -828,6 +828,7 @@ button {
         justify-content: start;
         top: 40px;
         width: 85vw;
+        height: fit-content;
         gap: 10px;
         overflow: auto;
         
